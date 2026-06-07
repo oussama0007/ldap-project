@@ -1,0 +1,120 @@
+dn: dc=oussama,dc=cat
+objectClass: top
+objectClass: dcObject
+objectClass: organization
+o: oussama
+dc: oussama
+structuralObjectClass: organization
+entryUUID: 6e7fe772-f6e4-1040-9b1b-7b858ce62d91
+creatorsName: cn=admin,dc=oussama,dc=cat
+createTimestamp: 20260607174535Z
+entryCSN: 20260607174535.133397Z#000000#000#000000
+modifiersName: cn=admin,dc=oussama,dc=cat
+modifyTimestamp: 20260607174535Z
+
+dn: ou=alumnes,dc=oussama,dc=cat
+objectClass: organizationalUnit
+ou: alumnes
+structuralObjectClass: organizationalUnit
+entryUUID: d9c95e76-f6e6-1040-9f4c-a95b7e9fad0c
+creatorsName: cn=admin,dc=oussama,dc=cat
+createTimestamp: 20260607180254Z
+entryCSN: 20260607180254.124547Z#000000#000#000000
+modifiersName: cn=admin,dc=oussama,dc=cat
+modifyTimestamp: 20260607180254Z
+
+dn: ou=professors,dc=oussama,dc=cat
+objectClass: organizationalUnit
+ou: professors
+structuralObjectClass: organizationalUnit
+entryUUID: d9caa01a-f6e6-1040-9f4d-a95b7e9fad0c
+creatorsName: cn=admin,dc=oussama,dc=cat
+createTimestamp: 20260607180254Z
+entryCSN: 20260607180254.132805Z#000000#000#000000
+modifiersName: cn=admin,dc=oussama,dc=cat
+modifyTimestamp: 20260607180254Z
+
+dn: uid=adam.rami,ou=alumnes,dc=oussama,dc=cat
+objectClass: inetOrgPerson
+cn: Adam Rami
+sn: Rami
+uid: adam.rami
+structuralObjectClass: inetOrgPerson
+entryUUID: 80e6141a-f6e7-1040-9f4e-a95b7e9fad0c
+creatorsName: cn=admin,dc=oussama,dc=cat
+createTimestamp: 20260607180734Z
+userPassword:: e1NTSEF9QmZJMWdROXNrL3pyMzloVXlVcGQzOWpVN25sTzNzdEM=
+entryCSN: 20260607182404.482083Z#000000#000#000000
+modifiersName: cn=admin,dc=oussama,dc=cat
+modifyTimestamp: 20260607182404Z
+
+dn: uid=nora.salim,ou=alumnes,dc=oussama,dc=cat
+objectClass: inetOrgPerson
+cn: Nora Salim
+sn: Salim
+uid: nora.salim
+structuralObjectClass: inetOrgPerson
+entryUUID: 80e74434-f6e7-1040-9f4f-a95b7e9fad0c
+creatorsName: cn=admin,dc=oussama,dc=cat
+createTimestamp: 20260607180734Z
+userPassword:: e1NTSEF9QmZJMWdROXNrL3pyMzloVXlVcGQzOWpVN25sTzNzdEM=
+entryCSN: 20260607182404.486865Z#000000#000#000000
+modifiersName: cn=admin,dc=oussama,dc=cat
+modifyTimestamp: 20260607182404Z
+
+dn: uid=ilyas.nadir,ou=alumnes,dc=oussama,dc=cat
+objectClass: inetOrgPerson
+cn: Ilyas Nadir
+sn: Nadir
+uid: ilyas.nadir
+structuralObjectClass: inetOrgPerson
+entryUUID: 80e878f4-f6e7-1040-9f50-a95b7e9fad0c
+creatorsName: cn=admin,dc=oussama,dc=cat
+createTimestamp: 20260607180734Z
+userPassword:: e1NTSEF9QmZJMWdROXNrL3pyMzloVXlVcGQzOWpVN25sTzNzdEM=
+entryCSN: 20260607182404.491741Z#000000#000#000000
+modifiersName: cn=admin,dc=oussama,dc=cat
+modifyTimestamp: 20260607182404Z
+
+dn: uid=salma.hadi,ou=professors,dc=oussama,dc=cat
+objectClass: inetOrgPerson
+cn: Salma Hadi
+sn: Hadi
+uid: salma.hadi
+structuralObjectClass: inetOrgPerson
+entryUUID: 80e9c790-f6e7-1040-9f51-a95b7e9fad0c
+creatorsName: cn=admin,dc=oussama,dc=cat
+createTimestamp: 20260607180734Z
+userPassword:: e1NTSEF9QmZJMWdROXNrL3pyMzloVXlVcGQzOWpVN25sTzNzdEM=
+entryCSN: 20260607182404.496717Z#000000#000#000000
+modifiersName: cn=admin,dc=oussama,dc=cat
+modifyTimestamp: 20260607182404Z
+
+dn: uid=omar.karim,ou=professors,dc=oussama,dc=cat
+objectClass: inetOrgPerson
+cn: Omar Karim
+sn: Karim
+uid: omar.karim
+structuralObjectClass: inetOrgPerson
+entryUUID: 80ea65e2-f6e7-1040-9f52-a95b7e9fad0c
+creatorsName: cn=admin,dc=oussama,dc=cat
+createTimestamp: 20260607180734Z
+userPassword:: e1NTSEF9QmZJMWdROXNrL3pyMzloVXlVcGQzOWpVN25sTzNzdEM=
+entryCSN: 20260607182404.501785Z#000000#000#000000
+modifiersName: cn=admin,dc=oussama,dc=cat
+modifyTimestamp: 20260607182404Z
+
+dn: uid=lina.fares,ou=professors,dc=oussama,dc=cat
+objectClass: inetOrgPerson
+cn: Lina Fares
+sn: Fares
+uid: lina.fares
+structuralObjectClass: inetOrgPerson
+entryUUID: 80eafdcc-f6e7-1040-9f53-a95b7e9fad0c
+creatorsName: cn=admin,dc=oussama,dc=cat
+createTimestamp: 20260607180734Z
+userPassword:: e1NTSEF9QmZJMWdROXNrL3pyMzloVXlVcGQzOWpVN25sTzNzdEM=
+entryCSN: 20260607182404.505688Z#000000#000#000000
+modifiersName: cn=admin,dc=oussama,dc=cat
+modifyTimestamp: 20260607182404Z
+

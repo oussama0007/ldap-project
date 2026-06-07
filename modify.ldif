@@ -1,0 +1,29 @@
+dn: uid=adam.rami,ou=alumnes,dc=oussama,dc=cat
+changetype: modify
+replace: userPassword
+userPassword: {SSHA}BfI1gQ9sk/zr39hUyUpd39jU7nlO3stC
+
+dn: uid=nora.salim,ou=alumnes,dc=oussama,dc=cat
+changetype: modify
+replace: userPassword
+userPassword: {SSHA}BfI1gQ9sk/zr39hUyUpd39jU7nlO3stC
+
+dn: uid=ilyas.nadir,ou=alumnes,dc=oussama,dc=cat
+changetype: modify
+replace: userPassword
+userPassword: {SSHA}BfI1gQ9sk/zr39hUyUpd39jU7nlO3stC
+
+dn: uid=salma.hadi,ou=professors,dc=oussama,dc=cat
+changetype: modify
+replace: userPassword
+userPassword: {SSHA}BfI1gQ9sk/zr39hUyUpd39jU7nlO3stC
+
+dn: uid=omar.karim,ou=professors,dc=oussama,dc=cat
+changetype: modify
+replace: userPassword
+userPassword: {SSHA}BfI1gQ9sk/zr39hUyUpd39jU7nlO3stC
+
+dn: uid=lina.fares,ou=professors,dc=oussama,dc=cat
+changetype: modify
+replace: userPassword
+userPassword: {SSHA}BfI1gQ9sk/zr39hUyUpd39jU7nlO3stC
